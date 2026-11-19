@@ -1,0 +1,21 @@
+style: &style
+
+fonts:
+  # ゴシック
+  俵俽 僑僔僢僋: &zh-font
+    replace: Source Han Sans SC
+    <<: *style
+  # Pゴシック
+  俵俽 俹僑僔僢僋: *zh-font
+  # 明朝
+  俵俽 柧挬: *zh-font
+  # P明朝
+  俵俽 俹柧挬: *zh-font
+  # UI Gothic
+  俵俽 UI Gothic: *zh-font
+  # メイリオ
+  儊僀儕僆: *zh-font
+  # Meiryo UI
+  Meiryo UI: *zh-font
+
+debug: false
