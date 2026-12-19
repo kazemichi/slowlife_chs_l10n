@@ -4,21 +4,21 @@
     "character": "アリエノール",
     "character_eng": "艾丽耶诺尔",
     "original": "「はぁ、はぁ……畑仕事より……\n　んっ、はぁ、はぁ、体力を使った……」",
-    "translation": "「哈啊、哈啊……比种田……嗯、哈啊、哈啊、还要费体力……」"
+    "translation": "「哈啊、哈啊……比种田……\n嗯、哈啊、哈啊、还要费体力……」"
   },
   {
     "node_id": 6,
     "character": "",
     "character_eng": "",
     "original": "乱れた服装を正し、身繕いを終える。",
-    "translation": "我整理好凌乱的衣服。"
+    "translation": "我整理好凌乱的衣衫，收拾妥当。"
   },
   {
     "node_id": 7,
     "character": "",
     "character_eng": "",
     "original": "そうして少し時間が経った後も、\nアリーはまだ呼吸を乱していた。",
-    "translation": "过了一会儿后，艾丽的呼吸仍然紊乱。"
+    "translation": "过了一会儿后，\n艾丽的呼吸仍然不稳。"
   },
   {
     "node_id": 8,
@@ -32,7 +32,7 @@
     "character": "アリエノール",
     "character_eng": "艾丽耶诺尔",
     "original": "「う、うむ……。\n　だが、主人は激し過ぎだと思う……」",
-    "translation": "「嗯、嗯……不过，感觉主人有些太过火了……」"
+    "translation": "「嗯、嗯……\n不过，感觉主人有些太过火了……」"
   },
   {
     "node_id": 10,

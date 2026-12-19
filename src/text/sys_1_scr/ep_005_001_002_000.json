@@ -1,0 +1,765 @@
+[
+  {
+    "node_id": 5,
+    "character": "",
+    "character_eng": "",
+    "original": "なお、スッキリと性欲が解消された頃には、\nすでに真っ暗になっていた。",
+    "translation": "顺带一提，当性欲得到彻底满足的时候……\n天色已经完全暗了下来。"
+  },
+  {
+    "node_id": 6,
+    "character": "",
+    "character_eng": "",
+    "original": "その所為で夕食を食べ損ねてしまったのだが……。",
+    "translation": "因此，我们没能吃上晚饭……"
+  },
+  {
+    "node_id": 7,
+    "character": "",
+    "character_eng": "",
+    "original": "畑仕事の疲れもあって、アリーもファルナもすぐに就寝。",
+    "translation": "再加上农活带来的疲惫，艾丽和法尔娜很快就睡着了。"
+  },
+  {
+    "node_id": 8,
+    "character": "",
+    "character_eng": "",
+    "original": "俺も疲労感に包まれながら、\n二人と共に眠りに落ちるのだった。",
+    "translation": "我也在疲劳感的包围下，\n和两人一起沉入了梦乡。"
+  },
+  {
+    "node_id": 11,
+    "character": "",
+    "character_eng": "",
+    "original": "開墾を始めてから、数日が経った日のこと。",
+    "translation": "这是在开始开垦田地之后，过了几天发生的事情。"
+  },
+  {
+    "node_id": 13,
+    "character": "アリエノール",
+    "character_eng": "艾丽耶诺尔",
+    "original": "「主人、ファルナ、すまない。\n　今日は畑仕事はできないのだ……」",
+    "translation": "「主人，法尔娜，抱歉。\n今天没法干农活了……」"
+  },
+  {
+    "node_id": 14,
+    "character": "",
+    "character_eng": "",
+    "original": "朝から冒険者風の防具に身を包み、\nアリーがそんなことを言ってきた。",
+    "translation": "一大早就穿上一身冒险者风格防具的艾丽，\n对我说了这番话。"
+  },
+  {
+    "node_id": 15,
+    "character": "",
+    "character_eng": "",
+    "original": "とはいえ、それもしかたがないのだ。",
+    "translation": "不过，这也是没办法的事情。"
+  },
+  {
+    "node_id": 16,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「毎日、畑仕事だけをしているわけにいかないだろ。\n　気にしなくて良いさ」",
+    "translation": "「总不能每天都只干农活嘛。\n不用在意。」"
+  },
+  {
+    "node_id": 18,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「そうですよ、アリー」",
+    "translation": "「就是啊，艾丽。」"
+  },
+  {
+    "node_id": 19,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「そろそろお肉がなくなりそうですし、\n　他の野草などもかなり減っていますから」",
+    "translation": "「肉差不多快要吃完了，\n其他野菜之类的储备也少了很多。」"
+  },
+  {
+    "node_id": 20,
+    "character": "",
+    "character_eng": "",
+    "original": "充実したスローライフを送るためには、\n自分たちでやらなければいけないことは多い。",
+    "translation": "为了过上充实的慢生活，\n有不少事情都得靠我们自己去做。"
+  },
+  {
+    "node_id": 21,
+    "character": "",
+    "character_eng": "",
+    "original": "そのため、今日のアリーの仕事は森の中での食材調達だ。",
+    "translation": "因此，艾丽今天的工作就是去森林里采集食材。"
+  },
+  {
+    "node_id": 22,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「いくら慣れてきたからって、\n　油断しないよう気をつけてな」",
+    "translation": "「虽说已经慢慢习惯了，\n但也要注意不能掉以轻心。」"
+  },
+  {
+    "node_id": 23,
+    "character": "アリエノール",
+    "character_eng": "艾丽耶诺尔",
+    "original": "「ああ、わかった。\n　任せてくれ、主人」",
+    "translation": "「嗯，我知道了。\n交给我吧，主人。」"
+  },
+  {
+    "node_id": 24,
+    "character": "アリエノール",
+    "character_eng": "艾丽耶诺尔",
+    "original": "「では、たっぷりと獲物を獲ってくるからな！」",
+    "translation": "「那么，我一定会带很多猎物回来的！」"
+  },
+  {
+    "node_id": 25,
+    "character": "",
+    "character_eng": "",
+    "original": "気合いを入れ、\nアリーは意気揚々と森の中へ入っていってしまった。",
+    "translation": "艾丽鼓足干劲，意气风发地走进森林里去了。"
+  },
+  {
+    "node_id": 26,
+    "character": "",
+    "character_eng": "",
+    "original": "その後ろ姿を見送り、俺はファルナの方へと向き直る。",
+    "translation": "目送着她的背影离开，我转身看向法尔娜。"
+  },
+  {
+    "node_id": 27,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「さて、俺たちは開墾作業の続きをしようか」",
+    "translation": "「好了，那我们继续开垦作业吧。」"
+  },
+  {
+    "node_id": 28,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「はい。\n　ですけど、ご主人様は無理は禁止ですからね？」",
+    "translation": "「好的。\n不过，主人您可不能勉强自己哦？」"
+  },
+  {
+    "node_id": 29,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「無理をして体を痛めてしまっては、\n　養生している意味がなくなってしまいます」",
+    "translation": "「要是勉强自己把身体弄伤了，\n那养伤就没有意义了。」"
+  },
+  {
+    "node_id": 30,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「わかってるさ」",
+    "translation": "「我知道啦。」"
+  },
+  {
+    "node_id": 31,
+    "character": "",
+    "character_eng": "",
+    "original": "多少動く程度ならばともかく、\n力仕事はできるだけ控えた方が良いだろう。",
+    "translation": "如果只是稍微活动一下倒还好，\n但还是尽量避免体力活吧。"
+  },
+  {
+    "node_id": 32,
+    "character": "",
+    "character_eng": "",
+    "original": "しかし、今日はアリーがいない。",
+    "translation": "不过，今天艾丽不在。"
+  },
+  {
+    "node_id": 33,
+    "character": "",
+    "character_eng": "",
+    "original": "力仕事担当がいないため、\n必然的にやれることが限られてしまう。",
+    "translation": "负责干力气活的人不在，\n那我能做的事情自然而然就受限了。"
+  },
+  {
+    "node_id": 34,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「昨日までで、だいぶ土を掘り返せたからな」",
+    "translation": "「到昨天为止，已经翻了不少土了嘛。」"
+  },
+  {
+    "node_id": 35,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「ご主人様が作った鋤のおかげですね。\n　あれほど効率が違うとは思いませんでした」",
+    "translation": "「这都是多亏了主人做的锄头。\n没想到效率居然能差这么多。」"
+  },
+  {
+    "node_id": 36,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「まあ、木片で土を掘ることに比べればな……」",
+    "translation": "「嗯，跟用木片翻土比起来当然……」"
+  },
+  {
+    "node_id": 37,
+    "character": "",
+    "character_eng": "",
+    "original": "専用の道具なら、どんな品質でも雲泥の差だろう。",
+    "translation": "只要是专用的工具，无论品质如何，效率都会有着天壤之别。"
+  },
+  {
+    "node_id": 38,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「それで、\n　今日はどのような作業をすれば良いのでしょうか？」",
+    "translation": "「那么，\n今天做什么样的活比较好呢？」"
+  },
+  {
+    "node_id": 39,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「そうだな……掘り起こした土から、\n　石や細かな木の根、草なんかを取り除こう」",
+    "translation": "「我想想……把翻起来的土里的石头、细小的树根、杂草之类的清理掉吧。」"
+  },
+  {
+    "node_id": 40,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「特に大きな物は取り除いたけど、\n　小さなものであればまだ残っているだろ？」",
+    "translation": "「虽然大块的东西已经清理掉了，\n但小的应该还有残留吧？」"
+  },
+  {
+    "node_id": 41,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「それらを取り除かないと、\n　ちゃんと作物も育たないからな」",
+    "translation": "「不把这些东西清理干净的话，\n作物就没法正常生长。」"
+  },
+  {
+    "node_id": 42,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「わかりました。\n　それでしたら、アリーがいなくてもできそうですね」",
+    "translation": "「明白了。\n这样的话，就算艾丽不在应该也能做呢。」"
+  },
+  {
+    "node_id": 43,
+    "character": "",
+    "character_eng": "",
+    "original": "大変で手間の掛かる作業だが、\n力仕事ではないし俺も負担なくやれるだろう。",
+    "translation": "虽然这个工作很费事，\n但不是体力活，我应该也能做。"
+  },
+  {
+    "node_id": 44,
+    "character": "",
+    "character_eng": "",
+    "original": "ここは、少し張り切って──。",
+    "translation": "这里就稍微努力一下吧——。"
+  },
+  {
+    "node_id": 45,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「ご主人様は、無理はせずに休み休みしてくださいね？」",
+    "translation": "「主人，请您不要勉强自己，要记得休息哦。」"
+  },
+  {
+    "node_id": 46,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「……わかってる」",
+    "translation": "「……我知道。」"
+  },
+  {
+    "node_id": 47,
+    "character": "",
+    "character_eng": "",
+    "original": "先にファルナに釘を刺されてしまった。",
+    "translation": "法尔娜提前给我打了预防针。"
+  },
+  {
+    "node_id": 48,
+    "character": "",
+    "character_eng": "",
+    "original": "俺の考えていたことがわかったのか、\n少しだけ呆れたような表情だ。",
+    "translation": "她似乎看穿了我的想法，\n神情显得有些无奈。"
+  },
+  {
+    "node_id": 49,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「無茶をしそうでしたら、\n　体を張ってでも止めますからね？」",
+    "translation": "「要是您打算硬来的话，\n我就算拼上性命也要阻止您哦？」"
+  },
+  {
+    "node_id": 50,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「わかった。気をつけるよ」",
+    "translation": "「知道了。我会注意的。」"
+  },
+  {
+    "node_id": 51,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「では、早速始めましょう」",
+    "translation": "「那么，我们就开始吧。」"
+  },
+  {
+    "node_id": 52,
+    "character": "",
+    "character_eng": "",
+    "original": "そして、俺たちは掘り起こした土に混じる石などを\n取り除く作業を開始する。",
+    "translation": "于是，我们开始清理混在翻出来的土里的石块等杂物。"
+  },
+  {
+    "node_id": 53,
+    "character": "",
+    "character_eng": "",
+    "original": "これはとても地味な作業だ。\nしゃがんで、いろいろ拾って、畑の外に捨てる。",
+    "translation": "这个工作非常枯燥。\n我们蹲在地上，把各种杂物捡起来扔到田地外面。"
+  },
+  {
+    "node_id": 54,
+    "character": "",
+    "character_eng": "",
+    "original": "ファルナの服装が服装なため、\n際どいところが見えそうになるのが、\n少しだけ気になるが……。",
+    "translation": "法尔娜的衣服比较暴露，\n有些地方感觉都快露出来了，\n稍微让人有点在意……"
+  },
+  {
+    "node_id": 55,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「ご主人様、無理はしていませんか？　\n　水もこまめに飲んでくださいね？」",
+    "translation": "「主人，您没有勉强自己吧？\n要记得多喝水哦？」"
+  },
+  {
+    "node_id": 56,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「それに汗をかいていますね。\n　少しジッとしていてください」",
+    "translation": "「而且您也出了很多汗。\n先稍微休息一下吧。」"
+  },
+  {
+    "node_id": 57,
+    "character": "",
+    "character_eng": "",
+    "original": "ファルナはことあるごとに、\nそうやって俺の世話を焼いてくる。",
+    "translation": "法尔娜时不时就会像这样照顾我。"
+  },
+  {
+    "node_id": 58,
+    "character": "",
+    "character_eng": "",
+    "original": "水を飲ませてくれて、布で汗を拭ってくれて\n……至れり尽くせりだ。",
+    "translation": "她会给我水喝，用布帮我擦汗……\n简直无微不至。"
+  },
+  {
+    "node_id": 59,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「あのな、ファルナ。\n　そこまでしなくても良いんだぞ？」",
+    "translation": "「我说，法尔娜。\n也不用做到这个地步吧？」"
+  },
+  {
+    "node_id": 60,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「ふふっ、お気になさらないでください。\n　楽しんでやっていることですので」",
+    "translation": "「呵呵，请您不必在意。\n我做这些事是出于自愿的。」"
+  },
+  {
+    "node_id": 61,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「そうは言うが……」",
+    "translation": "「话是这么说……」"
+  },
+  {
+    "node_id": 62,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「あっ……ご主人様。頬が土で汚れています」",
+    "translation": "「啊……主人，您的脸颊被土弄脏了。」"
+  },
+  {
+    "node_id": 63,
+    "character": "",
+    "character_eng": "",
+    "original": "そう言い、ファルナは無造作に俺へと体を寄せてきた。",
+    "translation": "说着，法尔娜随意地将身体靠了过来。"
+  },
+  {
+    "node_id": 64,
+    "character": "",
+    "character_eng": "",
+    "original": "そして、指先でそっと頬を撫で、土汚れを拭ってくれる。",
+    "translation": "接着，她用指尖轻轻抚摸我的脸颊，帮我擦掉泥土。"
+  },
+  {
+    "node_id": 65,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「……うん。綺麗になりましたね」",
+    "translation": "「……嗯，变干净了呢。」"
+  },
+  {
+    "node_id": 66,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「あ、ああ……助かったよ」",
+    "translation": "「啊，嗯……多亏你啦。」"
+  },
+  {
+    "node_id": 67,
+    "character": "",
+    "character_eng": "",
+    "original": "にっこりと至近距離で微笑みかけられる。\nそれだけで、俺はファルナにかける言葉を失っていた。",
+    "translation": "法尔娜在极近的距离对我微笑。\n光是这样，我一时竟不知道该对她说些什么。"
+  },
+  {
+    "node_id": 68,
+    "character": "",
+    "character_eng": "",
+    "original": "まぁ、楽しんでいるなら、\n無理に止めさせる必要もないしな……。",
+    "translation": "不过，既然她乐在其中，\n那我也没必要强行阻止她……"
+  },
+  {
+    "node_id": 69,
+    "character": "",
+    "character_eng": "",
+    "original": "ただ、何となく気恥ずかしい気持ちが込み上げてくる。",
+    "translation": "只是，莫名有股羞涩的感觉涌上心头。"
+  },
+  {
+    "node_id": 70,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「っと、そうだ。\n　木の根が結構溜まってきたな」",
+    "translation": "「啊，对了。\n树根已经积了不少了啊。」"
+  },
+  {
+    "node_id": 71,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「細長いロープが小屋にあったはずだから、\n　それでまとめていってくれないか？」",
+    "translation": "「小屋里应该有细长的绳子，\n你能用那个把这些树根都捆起来吗？」"
+  },
+  {
+    "node_id": 72,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「こんなものでも、ちゃんと乾かせば薪に使えるから」",
+    "translation": "「就算是这种东西，好好晾干之后也能当柴烧。」"
+  },
+  {
+    "node_id": 73,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「わかりました。すぐに取ってきます」",
+    "translation": "「好的，我马上去拿。」"
+  },
+  {
+    "node_id": 74,
+    "character": "",
+    "character_eng": "",
+    "original": "気恥ずかしさを隠す為、\nファルナへ別の仕事を言いつける。",
+    "translation": "为了掩饰自己的羞涩，\n我安排法尔娜去做别的事情。"
+  },
+  {
+    "node_id": 75,
+    "character": "",
+    "character_eng": "",
+    "original": "ロープの在処はすぐに思い当たったのか、\nファルナは小屋へと向った。",
+    "translation": "法尔娜似乎立刻就想到绳子放在哪儿了，\n径直朝小屋走去。"
+  },
+  {
+    "node_id": 76,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「さて、その間に俺は木の根を集めておくか」",
+    "translation": "「好了，趁这段时间，我先去把树根收集起来吧。」"
+  },
+  {
+    "node_id": 77,
+    "character": "",
+    "character_eng": "",
+    "original": "もっとも、薪にできたとしても、\nあまり上等なものではない。",
+    "translation": "不过，就算能当柴烧，品质也算不上多好。"
+  },
+  {
+    "node_id": 78,
+    "character": "",
+    "character_eng": "",
+    "original": "形がいびつなため、なかなか水分も抜けてくれないのだ。",
+    "translation": "因为形状不规则，水分很难晾干。"
+  },
+  {
+    "node_id": 79,
+    "character": "",
+    "character_eng": "",
+    "original": "まあ、森で生活する以上は、\nこんなものでも無駄にできないからな。",
+    "translation": "不过，既然要在森林里生活，\n就算是这种东西也不能白白浪费。"
+  },
+  {
+    "node_id": 80,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「ご主人様。\n　言っていたのはこのロープですよね？　\n　持ってきました」",
+    "translation": "「主人。\n您说的是这根绳子对吧？\n我拿过来了。」"
+  },
+  {
+    "node_id": 81,
+    "character": "",
+    "character_eng": "",
+    "original": "木の根の形や長さを合わせて集めていると、\nファルナがロープを持って戻って来た。",
+    "translation": "我正按着树根的形状和长短收集的时候，\n法尔娜拿着绳子回来了。"
+  },
+  {
+    "node_id": 82,
+    "character": "",
+    "character_eng": "",
+    "original": "一続きでかなり長いロープだ。",
+    "translation": "这是一整根相当长的绳子。"
+  },
+  {
+    "node_id": 83,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「そのロープを必要な長さで切って使うようにな」",
+    "translation": "「把绳子剪成需要的长度再用。」"
+  },
+  {
+    "node_id": 84,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「木の根は大きさごとに分けたから、\n　縛った後は薪置き場に積んでおいてくれ」",
+    "translation": "「树根我已经按大小分好了，\n捆好之后就堆到柴房去吧。」"
+  },
+  {
+    "node_id": 85,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「わかりました、ご主人様」",
+    "translation": "「好的，主人。」"
+  },
+  {
+    "node_id": 86,
+    "character": "",
+    "character_eng": "",
+    "original": "さて、ここはファルナに任せて、俺は石拾いの続きだ。",
+    "translation": "好了，这里就交给法尔娜，我继续去捡石头吧。"
+  },
+  {
+    "node_id": 87,
+    "character": "",
+    "character_eng": "",
+    "original": "錆の浮いた切れ味の悪そうなナイフを取り出した、\nファルナを尻目に、俺はすぐに畑へ戻る。",
+    "translation": "法尔娜拿出一把生锈的不锋利的小刀，\n我瞥了她一眼，随即回到田里。"
+  },
+  {
+    "node_id": 89,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「ふぅ……」",
+    "translation": "「呼……」"
+  },
+  {
+    "node_id": 90,
+    "character": "",
+    "character_eng": "",
+    "original": "持っていた人間の頭くらいの大きさの石を投げ捨て、\n俺はようやく一息付く。",
+    "translation": "我扔掉手上那块和人头差不多大的石头，\n总算能喘口气了。"
+  },
+  {
+    "node_id": 91,
+    "character": "",
+    "character_eng": "",
+    "original": "さすがに、重い物を持つのは辛かった。",
+    "translation": "果然，搬这么重的东西还是太吃力了。"
+  },
+  {
+    "node_id": 92,
+    "character": "",
+    "character_eng": "",
+    "original": "体の節々が痛むのを誤魔化すように、\n俺は軽く肩を回して体をほぐす。",
+    "translation": "我轻轻转动肩膀舒展身体，\n勉强缓解浑身关节传来的酸痛。"
+  },
+  {
+    "node_id": 93,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「きゃぁぁぁあぁっ！？」",
+    "translation": "「呀啊啊啊啊啊啊啊！？」"
+  },
+  {
+    "node_id": 94,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「ファルナ！？」",
+    "translation": "「法尔娜！？」"
+  },
+  {
+    "node_id": 95,
+    "character": "",
+    "character_eng": "",
+    "original": "そんな中、突然ファルナの悲鳴が聞こえてきた。",
+    "translation": "就在这时，突然传来法尔娜的惊呼声。"
+  },
+  {
+    "node_id": 96,
+    "character": "",
+    "character_eng": "",
+    "original": "何事かと思い、慌ててその声のした方へと視線を向ける。",
+    "translation": "我连忙看向声音传来的方向，不知道发生了什么事。"
+  },
+  {
+    "node_id": 97,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「……何をしているんだ、ファルナ？」",
+    "translation": "「……你怎么了，法尔娜？」"
+  },
+  {
+    "node_id": 98,
+    "character": "",
+    "character_eng": "",
+    "original": "何故かロープでグルグル巻きになっているファルナが、\nあられもない格好で地面に転がっていた。",
+    "translation": "不知为何，法尔娜被绳子捆了好几圈，\n模样狼狈地躺在地上。"
+  },
+  {
+    "node_id": 99,
+    "character": "",
+    "character_eng": "",
+    "original": "奴隷の服だからだろう。",
+    "translation": "大概是因为穿着奴隶的衣服吧。"
+  },
+  {
+    "node_id": 100,
+    "character": "",
+    "character_eng": "",
+    "original": "太股はおろか下着まで丸見えになり、\n乳房がロープで締められて妙に強調されている。",
+    "translation": "不仅大腿，就连内裤都露了出来，\n乳房被绳子勒住，显得格外突出。"
+  },
+  {
+    "node_id": 101,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「め、面目もありません……。\n　集中を欠いていました」",
+    "translation": "「真、真是丢脸……\n我太不专心了。」"
+  },
+  {
+    "node_id": 102,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「だからって、その格好は……」",
+    "translation": "「就算是这样，你这副模样……」"
+  },
+  {
+    "node_id": 103,
+    "character": "",
+    "character_eng": "",
+    "original": "ファルナの手には、錆の浮いたナイフが握られている。",
+    "translation": "法尔娜的手里握着一把生锈的小刀。"
+  },
+  {
+    "node_id": 104,
+    "character": "",
+    "character_eng": "",
+    "original": "そして、ロープはのこぎりで切断しようとしたかのように\n一部がボロボロになっていた。",
+    "translation": "而且，绳子有一部分已经破烂不堪，\n就像是被锯子锯断了一样。"
+  },
+  {
+    "node_id": 105,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「切れないナイフで無理矢理切ろうとしていたら、\n　ロープが体に絡まった？」",
+    "translation": "「你该不会是拿那把钝刀硬要割断绳子，\n结果绳子缠到身上了吧」"
+  },
+  {
+    "node_id": 106,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「はい……」",
+    "translation": "「是的……」"
+  },
+  {
+    "node_id": 107,
+    "character": "",
+    "character_eng": "",
+    "original": "恥じらいながらも、素直にファルナは頷いた。",
+    "translation": "法尔娜虽然很害羞，但还是老实地点了点头。"
+  },
+  {
+    "node_id": 108,
+    "character": "",
+    "character_eng": "",
+    "original": "それでどうしてこんな惨状になるのかはわからないが、\nファルナにしては珍しい失敗だ。",
+    "translation": "虽然不知道为什么会变成这么狼狈的样子，\n但法尔娜很少会犯这种错误。"
+  },
+  {
+    "node_id": 109,
+    "character": "",
+    "character_eng": "",
+    "original": "しかし、何というか……。",
+    "translation": "不过，怎么说呢……"
+  },
+  {
+    "node_id": 110,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「エロい格好……だよな……」",
+    "translation": "「这姿势……确实挺色情的……」"
+  },
+  {
+    "node_id": 111,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「……っ！？　あ、あの、ご主人様……？　\n　そのオチ○チンが、\n　大きくなっているようなのですけど……？」",
+    "translation": "「……！？那、那个，主人……？\n您的鸡鸡……好像变大了……？」"
+  },
+  {
+    "node_id": 112,
+    "character": "",
+    "character_eng": "",
+    "original": "俺を見て、\nファルナは転がった状態のままビクリと体を震わせた。",
+    "translation": "法尔娜看着我，\n保持着倒在地上的姿势，身子猛地一颤。"
+  },
+  {
+    "node_id": 113,
+    "character": "",
+    "character_eng": "",
+    "original": "ほどよく体が疲労しているからだろうか？",
+    "translation": "难道是因为身体已经有点疲惫了吗？"
+  },
+  {
+    "node_id": 114,
+    "character": "",
+    "character_eng": "",
+    "original": "疲れているのに……。\nいや、疲れているからこそ、\n股間が勝手に反応してしまう。",
+    "translation": "明明很累……\n不，正因为很累……胯部才会不由自主地有反应。"
+  },
+  {
+    "node_id": 115,
+    "character": "ガーラント",
+    "character_eng": "加兰德",
+    "original": "「……ファルナ。良いか……？」",
+    "translation": "「……法尔娜，可以吗……？」"
+  },
+  {
+    "node_id": 116,
+    "character": "ファルナ",
+    "character_eng": "法尔娜",
+    "original": "「あ、あの、ちょっと待ってください！　\n　良いですけど、できれば解放されてから\n　──ひゃぁんっ」",
+    "translation": "「那、那个，请等一下！\n可以是可以，但还是等我被解开之后\n——呀啊！」"
+  },
+  {
+    "node_id": 117,
+    "character": "",
+    "character_eng": "",
+    "original": "ファルナは焦ったように声をあげるが、\n俺は止まれなかった。",
+    "translation": "法尔娜焦急地叫道，\n但我已经停不下来了。"
+  },
+  {
+    "node_id": 118,
+    "character": "",
+    "character_eng": "",
+    "original": "ロープが絡まったままのファルナへと、\nゆっくり覆い被さっていく。",
+    "translation": "我慢慢地压在了被绳子缠着的法尔娜身上。"
+  }
+]
